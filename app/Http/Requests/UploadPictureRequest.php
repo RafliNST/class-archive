@@ -29,7 +29,8 @@ class UploadPictureRequest extends FormRequest
                 'required',
                 'image',
                 'mimes:jpeg,png,jpg,svg',
-                'max:2048'
+                'max:3072',
+                'min:10'
             ]
         ];
     }

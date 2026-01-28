@@ -35,4 +35,7 @@ return [
         ],
     ],
 
+    'tinypng' => [
+        'key' => env('TINIFY_API_KEY'),
+    ]
 ];
